@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Hall</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h2>Add New Hall</h2>
+        <form id="add-hall-form">
+            <div class="input-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required />
+            </div>
+            <div class="input-group">
+                <label for="location">Location</label>
+                <input type="text" id="location" name="location" required />
+            </div>
+            <div class="input-group">
+                <label for="capacity">Capacity</label>
+                <input type="number" id="capacity" name="capacity" min="1" required />
+            </div>
+            <div class="input-group">
+                <label><input type="checkbox" id="hasProjector" name="hasProjector" /> Has Projector</label>
+            </div>
+            <div class="input-group">
+                <label><input type="checkbox" id="hasAc" name="hasAc" /> Has AC</label>
+            </div>
+            <div class="input-group">
+                <label><input type="checkbox" id="hasWhiteboard" name="hasWhiteboard" /> Has Whiteboard</label>
+            </div>
+            <div class="input-group">
+                <label for="description">Description</label>
+                <textarea id="description" name="description"></textarea>
+            </div>
+            <button type="submit">Save Hall</button>
+            <p id="status" class="status"></p>
+        </form>
+        <button id="back-btn">Back to Dashboard</button>
+    </div>
+    <script src="add_hall.js"></script>
+</body>
+</html>
